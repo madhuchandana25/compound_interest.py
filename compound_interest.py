@@ -1,6 +1,5 @@
 # compound_interest.py
 print("25331A05P0 || Compound interest output")
-print("===== COMPOUND INTEREST CALCULATOR =====")
 name = input("Enter your name: ")
 p = float(input("Enter the principal amount: "))
 r = float(input("Enter the rate of interest (%): "))
